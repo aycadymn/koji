@@ -1,1 +1,401 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Koji Fermentasyonu - Döngüsel Gıda Platformu</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+        body { font-family: 'Inter', sans-serif; }
+        
+        .gradient-bg {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+        
+        .card-hover {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .card-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+        }
+        
+        .koji-animation {
+            animation: float 3s ease-in-out infinite;
+        }
+        
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+        }
+        
+        .process-step {
+            opacity: 0;
+            transform: translateX(-30px);
+            animation: slideIn 0.6s ease forwards;
+        }
+        
+        .process-step:nth-child(1) { animation-delay: 0.2s; }
+        .process-step:nth-child(2) { animation-delay: 0.4s; }
+        .process-step:nth-child(3) { animation-delay: 0.6s; }
+        .process-step:nth-child(4) { animation-delay: 0.8s; }
+        
+        @keyframes slideIn {
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Header -->
+    <header class="gradient-bg text-white py-16">
+        <div class="container mx-auto px-6 text-center">
+            <div class="koji-animation inline-block text-6xl mb-4 text-white">⬢</div>
+            <h1 class="text-5xl font-bold mb-4">Koji Fermentasyonu</h1>
+            <p class="text-xl opacity-90 max-w-2xl mx-auto">Döngüsel Gıda Platformu - Atığı Hammaddeye Dönüştüren İnovatif Çözüm</p>
+        </div>
+    </header>
+
+    <!-- Ana İçerik -->
+    <main class="container mx-auto px-6 py-12">
+        <!-- İş Modeli - Lean Canvas -->
+        <section class="mb-16">
+            <h2 class="text-3xl font-bold text-gray-800 mb-8 text-center">Döngüsel Gıda Platformu - İş Modeli</h2>
+            <div class="bg-gradient-to-br from-emerald-50 to-teal-50 rounded-2xl p-8 mb-8">
+                <div class="text-center mb-8">
+                    <h3 class="text-2xl font-bold text-emerald-800 mb-4">🔄 Eşsiz Değer Önerisi</h3>
+                    <p class="text-xl text-emerald-700 font-semibold">"Atığı hammaddeye dönüştüren döngüsel gıda platformu"</p>
+                    <p class="text-emerald-600 mt-2">Gıda israfına karşı yenilikçi teknoloji tabanlı döngüsel yaklaşım</p>
+                </div>
+                
+                <div class="grid lg:grid-cols-3 gap-8">
+                    <!-- Problem & Çözüm -->
+                    <div class="bg-white rounded-xl p-6 shadow-lg">
+                        <h4 class="text-lg font-bold text-red-600 mb-4 flex items-center">
+                            <span class="text-2xl mr-2 text-red-600">▲</span>Problem
+                        </h4>
+                        <ul class="text-gray-700 space-y-2 text-sm mb-6">
+                            <li>• Üretici ve perakendecilerin gıda atıkları üçte bir oranında artıyor</li>
+                            <li>• Atıkların değerlendirilmesi için sistematik eksiklik</li>
+                        </ul>
+                        
+                        <h4 class="text-lg font-bold text-green-600 mb-4 flex items-center">
+                            <span class="text-2xl mr-2 text-green-600">●</span>Çözüm
+                        </h4>
+                        <ul class="text-gray-700 space-y-2 text-sm">
+                            <li>• Koji fermentasyonu ile atıkları fonksiyonel gıdalara dönüştürme</li>
+                            <li>• Üretici ve STK'larla sürdürülebilir değer zinciri</li>
+                        </ul>
+                    </div>
+                    
+                    <!-- Müşteri Segmentleri & Kanallar -->
+                    <div class="bg-white rounded-xl p-6 shadow-lg">
+                        <h4 class="text-lg font-bold text-blue-600 mb-4 flex items-center">
+                            <span class="text-2xl mr-2 text-blue-600">■</span>Müşteri Segmentleri
+                        </h4>
+                        <div class="text-sm text-gray-700 mb-4">
+                            <p class="font-semibold mb-2">B2B:</p>
+                            <ul class="space-y-1 ml-4">
+                                <li>• Gıda atığı olan üreticiler</li>
+                                <li>• Perakendeciler</li>
+                                <li>• Restoranlar ve market zincirleri</li>
+                            </ul>
+                            <p class="font-semibold mb-2 mt-3">B2C:</p>
+                            <ul class="space-y-1 ml-4">
+                                <li>• Vegan/vejetaryen topluluklar</li>
+                                <li>• Çevre duyarlı gençler</li>
+                            </ul>
+                        </div>
+                        
+                        <h4 class="text-lg font-bold text-purple-600 mb-4 flex items-center">
+                            <span class="text-2xl mr-2 text-purple-600">◆</span>Kanallar
+                        </h4>
+                        <ul class="text-gray-700 space-y-1 text-sm">
+                            <li>• E-ticaret platformları</li>
+                            <li>• Organik ürün mağazaları</li>
+                            <li>• STK ve belediye projeleri</li>
+                            <li>• Sosyal medya</li>
+                        </ul>
+                    </div>
+                    
+                    <!-- Gelir & Metrikler -->
+                    <div class="bg-white rounded-xl p-6 shadow-lg">
+                        <h4 class="text-lg font-bold text-emerald-600 mb-4 flex items-center">
+                            <span class="text-2xl mr-2 text-emerald-600">▼</span>Gelir Kaynakları
+                        </h4>
+                        <ul class="text-gray-700 space-y-1 text-sm mb-4">
+                            <li>• Fermente ürün satışları (ekmek, sos, içecek)</li>
+                            <li>• B2B ürün satışları</li>
+                            <li>• Atık işleme hizmet bedeli</li>
+                            <li>• Karbon azaltım sertifikaları</li>
+                            <li>• Üyelik/abonelik ücretleri</li>
+                            <li>• Sosyal girişim fonları ve hibeler</li>
+                        </ul>
+                        
+                        <h4 class="text-lg font-bold text-orange-600 mb-4 flex items-center">
+                            <span class="text-2xl mr-2 text-orange-600">▬</span>Önemli Metrikler
+                        </h4>
+                        <ul class="text-gray-700 space-y-1 text-sm">
+                            <li>• İşlenen gıda atık miktarı (aylık-yıllık)</li>
+                            <li>• Üretilen ve satılan ürün adedi</li>
+                            <li>• Tekrar satın alma oranı</li>
+                            <li>• Karbon emisyonu azaltımı</li>
+                            <li>• B2B iş birliği sayısı</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Adil Olmayan Avantaj -->
+        <section class="mb-16">
+            <div class="bg-gradient-to-r from-indigo-500 to-purple-600 rounded-2xl p-8 text-white text-center">
+                <h3 class="text-2xl font-bold mb-4"><span class="text-white">◆</span> Adil Olmayan Avantajımız</h3>
+                <div class="grid md:grid-cols-2 gap-6 max-w-4xl mx-auto">
+                    <div class="bg-white/10 rounded-xl p-6">
+                        <div class="text-3xl mb-3 text-white">●</div>
+                        <h4 class="font-semibold mb-2">Türkiye'de İlk</h4>
+                        <p class="text-sm opacity-90">Döngüsel gıda işbirlikleri alanında nadir deneyim</p>
+                    </div>
+                    <div class="bg-white/10 rounded-xl p-6">
+                        <div class="text-3xl mb-3 text-white">■</div>
+                        <h4 class="font-semibold mb-2">Uzman Teknoloji</h4>
+                        <p class="text-sm opacity-90">Atık değerini artıran yazılım ve Ar-Ge bilgisi</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Maliyet Yapısı -->
+        <section class="mb-16">
+            <h2 class="text-3xl font-bold text-gray-800 mb-8 text-center">Maliyet Yapısı</h2>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="bg-white rounded-xl shadow-lg p-6 card-hover">
+                    <div class="text-3xl mb-3 text-center text-gray-700">■</div>
+                    <h3 class="font-semibold text-lg mb-2 text-center">Üretim Altyapısı</h3>
+                    <p class="text-gray-600 text-sm text-center">Fermantasyon tesisleri ve ekipmanları</p>
+                </div>
+                <div class="bg-white rounded-xl shadow-lg p-6 card-hover">
+                    <div class="text-3xl mb-3 text-center text-gray-700">▲</div>
+                    <h3 class="font-semibold text-lg mb-2 text-center">Lojistik</h3>
+                    <p class="text-gray-600 text-sm text-center">Atık toplama ve ürün dağıtımı</p>
+                </div>
+                <div class="bg-white rounded-xl shadow-lg p-6 card-hover">
+                    <div class="text-3xl mb-3 text-center text-gray-700">●</div>
+                    <h3 class="font-semibold text-lg mb-2 text-center">Ar-Ge</h3>
+                    <p class="text-gray-600 text-sm text-center">Ürün geliştirme ve inovasyon</p>
+                </div>
+                <div class="bg-white rounded-xl shadow-lg p-6 card-hover">
+                    <div class="text-3xl mb-3 text-center text-gray-700">◆</div>
+                    <h3 class="font-semibold text-lg mb-2 text-center">Dijital Platform</h3>
+                    <p class="text-gray-600 text-sm text-center">Yazılım geliştirme ve bakım</p>
+                </div>
+                <div class="bg-white rounded-xl shadow-lg p-6 card-hover">
+                    <div class="text-3xl mb-3 text-center text-gray-700">▼</div>
+                    <h3 class="font-semibold text-lg mb-2 text-center">Pazarlama</h3>
+                    <p class="text-gray-600 text-sm text-center">Marka iletişimi ve tanıtım</p>
+                </div>
+                <div class="bg-white rounded-xl shadow-lg p-6 card-hover">
+                    <div class="text-3xl mb-3 text-center text-gray-700">▬</div>
+                    <h3 class="font-semibold text-lg mb-2 text-center">Depolama</h3>
+                    <p class="text-gray-600 text-sm text-center">Ürün saklama ve envanter</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Koji Nedir? -->
+        <section class="mb-16">
+            <div class="bg-white rounded-2xl shadow-lg p-8 card-hover">
+                <h2 class="text-3xl font-bold text-gray-800 mb-6 flex items-center">
+                    <span class="text-4xl mr-3 text-gray-700">●</span>
+                    Koji Nedir?
+                </h2>
+                <div class="grid md:grid-cols-2 gap-8">
+                    <div>
+                        <p class="text-gray-600 text-lg leading-relaxed mb-4">
+                            Koji, <strong>Aspergillus oryzae</strong> mantarının pirinç, soya fasulyesi veya diğer tahıllar üzerinde büyümesiyle oluşan fermentasyon ajanıdır. Bu "mucize mantar" Doğu Asya mutfağının temelini oluşturur.
+                        </p>
+                        <p class="text-gray-600 text-lg leading-relaxed">
+                            Japonca'da "kōji" (麹) olarak bilinen bu organizma, proteinleri ve karbonhidratları parçalayarak umami tadını ortaya çıkarır.
+                        </p>
+                    </div>
+                    <div class="bg-gradient-to-br from-purple-100 to-blue-100 rounded-xl p-6">
+                        <h3 class="font-semibold text-lg mb-3 text-gray-800">Bilimsel Sınıflandırma</h3>
+                        <ul class="space-y-2 text-gray-700">
+                            <li><strong>Krallık:</strong> Fungi</li>
+                            <li><strong>Şube:</strong> Ascomycota</li>
+                            <li><strong>Sınıf:</strong> Eurotiomycetes</li>
+                            <li><strong>Tür:</strong> Aspergillus oryzae</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Fermentasyon Süreci -->
+        <section class="mb-16">
+            <h2 class="text-3xl font-bold text-gray-800 mb-8 text-center">Fermentasyon Süreci</h2>
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="process-step bg-white rounded-xl shadow-lg p-6 text-center card-hover">
+                    <div class="text-4xl mb-4 text-gray-700">■</div>
+                    <h3 class="font-semibold text-lg mb-2">1. Hazırlık</h3>
+                    <p class="text-gray-600">Pirinç veya soya fasulyesi haşlanır ve uygun sıcaklığa getirilir</p>
+                </div>
+                <div class="process-step bg-white rounded-xl shadow-lg p-6 text-center card-hover">
+                    <div class="text-4xl mb-4 text-gray-700">●</div>
+                    <h3 class="font-semibold text-lg mb-2">2. Aşılama</h3>
+                    <p class="text-gray-600">Aspergillus oryzae sporları substrata eklenir</p>
+                </div>
+                <div class="process-step bg-white rounded-xl shadow-lg p-6 text-center card-hover">
+                    <div class="text-4xl mb-4 text-gray-700">▲</div>
+                    <h3 class="font-semibold text-lg mb-2">3. İnkübasyon</h3>
+                    <p class="text-gray-600">30-35°C'de 48-72 saat kontrollü ortamda bekletilir</p>
+                </div>
+                <div class="process-step bg-white rounded-xl shadow-lg p-6 text-center card-hover">
+                    <div class="text-4xl mb-4 text-gray-700">◆</div>
+                    <h3 class="font-semibold text-lg mb-2">4. Olgunlaşma</h3>
+                    <p class="text-gray-600">Beyaz misel ağı oluşur ve koji hazır hale gelir</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Koji Ürünleri -->
+        <section class="mb-16">
+            <h2 class="text-3xl font-bold text-gray-800 mb-8 text-center">Koji ile Yapılan Ürünler</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden card-hover">
+                    <div class="bg-gradient-to-r from-amber-400 to-orange-500 p-6 text-center">
+                        <div class="text-4xl text-white mb-2">●</div>
+                        <h3 class="text-xl font-bold text-white">Sake</h3>
+                    </div>
+                    <div class="p-6">
+                        <p class="text-gray-600">Pirinç kojisi ile yapılan geleneksel Japon pirinç şarabı. Koji, pirincin nişastasını şekere dönüştürür.</p>
+                    </div>
+                </div>
+                
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden card-hover">
+                    <div class="bg-gradient-to-r from-red-500 to-pink-500 p-6 text-center">
+                        <div class="text-4xl text-white mb-2">■</div>
+                        <h3 class="text-xl font-bold text-white">Soy Sosu</h3>
+                    </div>
+                    <div class="p-6">
+                        <p class="text-gray-600">Soya fasulyesi kojisi ile yapılan umami açısından zengin sos. Aylar süren fermentasyon gerektirir.</p>
+                    </div>
+                </div>
+                
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden card-hover">
+                    <div class="bg-gradient-to-r from-yellow-500 to-amber-500 p-6 text-center">
+                        <div class="text-4xl text-white mb-2">▲</div>
+                        <h3 class="text-xl font-bold text-white">Miso</h3>
+                    </div>
+                    <div class="p-6">
+                        <p class="text-gray-600">Soya fasulyesi kojisi ile yapılan fermente pasta. Çorba ve soslar için temel malzeme.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sağlık Faydaları -->
+        <section class="mb-16">
+            <div class="bg-gradient-to-r from-green-400 to-blue-500 rounded-2xl p-8 text-white">
+                <h2 class="text-3xl font-bold mb-6 text-center">Sağlık Faydaları</h2>
+                <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+                    <div class="text-center">
+                        <div class="text-3xl mb-3 text-white">●</div>
+                        <h3 class="font-semibold mb-2">Probiyotik</h3>
+                        <p class="text-sm opacity-90">Bağırsak sağlığını destekler</p>
+                    </div>
+                    <div class="text-center">
+                        <div class="text-3xl mb-3 text-white">■</div>
+                        <h3 class="font-semibold mb-2">Enzimler</h3>
+                        <p class="text-sm opacity-90">Sindirim enzimlerini artırır</p>
+                    </div>
+                    <div class="text-center">
+                        <div class="text-3xl mb-3 text-white">▲</div>
+                        <h3 class="font-semibold mb-2">Antioksidan</h3>
+                        <p class="text-sm opacity-90">Hücresel hasarı önler</p>
+                    </div>
+                    <div class="text-center">
+                        <div class="text-3xl mb-3 text-white">◆</div>
+                        <h3 class="font-semibold mb-2">Amino Asitler</h3>
+                        <p class="text-sm opacity-90">Protein kalitesini artırır</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- İnteraktif Bilgi Kartları -->
+        <section class="mb-16">
+            <h2 class="text-3xl font-bold text-gray-800 mb-8 text-center">Daha Fazla Bilgi</h2>
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="bg-white rounded-xl shadow-lg p-6 card-hover cursor-pointer" onclick="toggleInfo('history')">
+                    <div class="flex items-center justify-between mb-4">
+                        <h3 class="text-xl font-semibold text-gray-800"><span class="text-gray-700">■</span> Tarihçe</h3>
+                        <span class="text-2xl" id="history-icon">+</span>
+                    </div>
+                    <div id="history-content" class="hidden">
+                        <p class="text-gray-600">Koji fermentasyonu 2000 yıldan fazla bir süredir Çin'de kullanılmaktadır. Japonya'ya 8. yüzyılda gelmiş ve orada mükemmelleştirilmiştir. Bugün dünya çapında gourmet mutfaklarda kullanılmaktadır.</p>
+                    </div>
+                </div>
+                
+                <div class="bg-white rounded-xl shadow-lg p-6 card-hover cursor-pointer" onclick="toggleInfo('modern')">
+                    <div class="flex items-center justify-between mb-4">
+                        <h3 class="text-xl font-semibold text-gray-800"><span class="text-gray-700">●</span> Modern Kullanım</h3>
+                        <span class="text-2xl" id="modern-icon">+</span>
+                    </div>
+                    <div id="modern-content" class="hidden">
+                        <p class="text-gray-600">Günümüzde koji, sadece geleneksel ürünlerde değil, modern gastronomi ve biyoteknolojide de kullanılmaktadır. Protein alternatifi üretimi ve yeni lezzet profilleri geliştirmede önemli rol oynamaktadır.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-8">
+        <div class="container mx-auto px-6 text-center">
+            <p class="text-lg mb-2"><span class="text-white">⬢</span> Döngüsel Gıda Platformu</p>
+            <p class="text-gray-400 mb-4">Atığı hammaddeye dönüştüren koji fermentasyonu ile sürdürülebilir gelecek</p>
+            <div class="border-t border-gray-600 pt-4">
+                <p class="text-sm text-gray-300 mb-2">Bu içerik Eva projesi kapsamında Gıda Mühendisi Ayça Adıyaman tarafından hazırlanmıştır.</p>
+                <p class="text-sm text-gray-400 mb-2">Tüm hakları saklıdır © 2025</p>
+                <a href="https://www.linkedin.com/in/ayca-adiyaman/" target="_blank" rel="noopener noreferrer" class="text-blue-400 hover:text-blue-300 text-sm transition-colors">
+                    LinkedIn: Ayça Adıyaman
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function toggleInfo(section) {
+            const content = document.getElementById(section + '-content');
+            const icon = document.getElementById(section + '-icon');
+            
+            if (content.classList.contains('hidden')) {
+                content.classList.remove('hidden');
+                content.style.animation = 'slideIn 0.3s ease forwards';
+                icon.textContent = '−';
+            } else {
+                content.classList.add('hidden');
+                icon.textContent = '+';
+            }
+        }
+
+        // Sayfa yüklendiğinde animasyonları başlat
+        window.addEventListener('load', function() {
+            const steps = document.querySelectorAll('.process-step');
+            steps.forEach((step, index) => {
+                setTimeout(() => {
+                    step.style.opacity = '1';
+                    step.style.transform = 'translateX(0)';
+                }, index * 200);
+            });
+        });
+    </script>
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'983474401315f51b',t:'MTc1ODU3MTkxNC4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
 
